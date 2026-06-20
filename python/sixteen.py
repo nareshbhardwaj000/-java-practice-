@@ -1,0 +1,21 @@
+import numpy as np
+arr1 =np.array([1,2,3,4,5,11,22,33])
+print(arr1)
+print(arr1.ndim)
+len(arr1)
+# create 2d array 
+arr2=np.array([[1,2,3],[4,5,6]])
+print (arr2)
+arr3 = np.arange(1,21)
+print(arr3)
+arr4=arr3.reshape(4,5)
+print(arr4)
+arr5=arr3.reshape(2,2,5)
+print (arr5)
+print (arr3[0])
+print (arr3[0:6:1])
+arr6=arr3.reshape(2,2,5)
+print(arr6)
+arr=np.zeros((4,3))
+print (arr)
+import random as r
